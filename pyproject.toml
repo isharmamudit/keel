@@ -7,7 +7,7 @@ name = "keel-db"
 version = "1.0.0"
 description = "A small SQL database in pure Python, built around surviving a crash"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Mudit Sharma" }]
 keywords = ["database", "sql", "b-tree", "write-ahead-log", "crash-recovery", "storage-engine"]

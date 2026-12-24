@@ -33,7 +33,7 @@ Solaris
 (1 row)
 ```
 
-No installation, no dependencies, Python 3.9 or newer. `.help` lists the
+No installation, no dependencies, Python 3.10 or newer. `.help` lists the
 dot-commands; everything else is SQL.
 
 ---
